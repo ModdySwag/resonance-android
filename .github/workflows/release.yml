@@ -137,7 +137,7 @@ jobs:
           cp app/build/outputs/bundle/release/*.aab "resonance-studio-${{ github.ref_name }}.aab"
 
       - name: Keep it as a workflow artifact too
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: resonance-release-apk
           path: |
